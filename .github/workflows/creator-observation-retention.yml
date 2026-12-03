@@ -1,0 +1,47 @@
+name: Keep the latest author project observations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - projects.json
+      - project-history/**
+      - .github/scripts/retain-creator-observations.py
+      - .github/workflows/creator-observation-retention.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: creator-observation-retention
+  cancel-in-progress: false
+
+jobs:
+  retain:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Keep up to 100 observations per author project
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python3 .github/scripts/retain-creator-observations.py
+            git add -u
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            git commit -m "Keep the latest 100 author project observations"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+          done
+          exit 1
