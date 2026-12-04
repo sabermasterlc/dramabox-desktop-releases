@@ -56,7 +56,7 @@ def compact_feed(feed):
                 raise ValueError(f"Invalid archive for {project_id}: {file}")
             observations.update((observation_key(row), row) for row in archive["history"])
         metrics = project.get("metrics") or {}
-        if isinstance(metrics.get("updatedAt"), str) and isinstance(metrics.get("source"), str):
+        if all(isinstance(value, str) and value for value in (metrics.get("updatedAt"), metrics.get("source"))):
             observations[observation_key(metrics)] = metrics
         observations.update(
             (observation_key(row), row) for row in project.get("history", [])
