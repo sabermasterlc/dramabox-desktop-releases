@@ -8,10 +8,10 @@
 
 全平台剧场 · 自动检测连接 · AI 字幕翻译 · 共享弹幕 · 收藏续播
 
-[![Windows 1.1.22](https://img.shields.io/badge/Windows-1.1.22-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.22)
-[![macOS 1.1.22](https://img.shields.io/badge/macOS-1.1.22-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.22)
+[![Windows 1.1.23](https://img.shields.io/badge/Windows-1.1.23-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.23)
+[![macOS 1.1.23](https://img.shields.io/badge/macOS-1.1.23-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.23)
 
-**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.22/DRAVO_1.1.22_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.22](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.22/DRAVO_1.1.22_aarch64.dmg)**
+**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.23/DRAVO_1.1.23_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.23](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.23/DRAVO_1.1.23_aarch64.dmg)**
 
 Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
@@ -21,9 +21,9 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 ---
 
-## 1.1.22 更新
+## 1.1.23 更新
 
-团队工作区改为页内清单，支持记住访问码以及一次同步团队和外包项目。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.22)。
+Mac 应用内播放沿用已配置的网络线路。播放页顶部显示官网免费集数和可确认的全集免费片源，剧情简介默认折叠。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.23)。
 
 ## 从 DramaBox 开始，找到下一部想看的剧
 
@@ -59,8 +59,8 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 | 系统 | 下载 | 使用要求 |
 | --- | --- | --- |
-| **Windows 1.1.22 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.22/DRAVO_1.1.22_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
-| **Mac 1.1.22 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.22/DRAVO_1.1.22_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
+| **Windows 1.1.23 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.23/DRAVO_1.1.23_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
+| **Mac 1.1.23 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.23/DRAVO_1.1.23_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
 
 **Windows：** 下载并安装后，首次按玻璃向导选择平台并自动检测连接，完成后会记住设置。已开启 VPN 时先检测系统网络；需要时可填写本机 HTTP 代理端口。原安装版可在「设置与快捷键 → 软件更新」检查新版本；下载后会校验更新签名，再由你选择安装。0.8.0 及更早版本需先手动安装新版。
 
@@ -96,16 +96,16 @@ ReelShort、GoodShort、DramaBox、AnyShort、MoboReels、ShortMax、Vigloo 已�
 
 **付费剧集能直接看吗？** 播放始终按平台对当前章节的授权执行。各平台的账号、会员与逐集播放权限相互独立。
 
-**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.22 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
+**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.23 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
 
-**验证到什么程度？** 1.1.22 的前端测试、Windows 安装包完整性、Mac DMG 完整性和双端更新包的签名及版本绑定均已通过检查。已在 Mac 上实测 DramaBox 片库和公开播放。Windows 实机安装和播放仍待验证。
+**验证到什么程度？** 1.1.23 的前端测试、Windows 安装包完整性、Mac DMG 完整性和双端更新包的签名及版本绑定均已通过检查。已在 Mac 上实测 DramaBox 片库和公开播放。Windows 实机安装和播放仍待验证。
 
 问题反馈请附系统与软件版本、平台、网络方式、剧名 / 集号、操作步骤及提示，并遮住账号和配对码等私人信息：[提交问题](https://github.com/sabermasterlc/dramabox-desktop-releases/issues)。
 
 <details>
 <summary><b>版本记录与开发资料</b></summary>
 
-- [Windows 与 macOS 1.1.22 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.22)
+- [Windows 与 macOS 1.1.23 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.23)
 - [Windows 1.1.16 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.16)
 - [Mac 1.1.16 软件内更新](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.16)
 - [独立 SwiftUI 原生界面开发记录](docs/native-macos-preview.md)
