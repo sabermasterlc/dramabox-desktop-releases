@@ -19975,18 +19975,39 @@
       "description": "Lucian Draven gives up the dragon throne and lives as a donkey keeper. After his fiancée leaves him, the Duchess of the North stands by him. When his donkey reveals its true form, Lucian returns to claim the throne.",
       "dramaUrl": "https://www.dramabox.com/drama/42000034347/Kneel-The-Donkey-Keeper-is-Your-Dragon-King",
       "episodes": 50,
-      "history": [],
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 485740,
+          "heat": null,
+          "plays": 14409029,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-04T10:25:20.042Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 485740,
+          "heat": null,
+          "plays": 14409029,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-04T10:30:20.827Z"
+        }
+      ],
       "id": "dramabox-42000034347-en",
       "kind": "ai",
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": null,
+        "favorites": 485740,
         "heat": null,
-        "plays": null,
+        "plays": 14409029,
         "rating": null,
-        "source": "",
-        "updatedAt": ""
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-04T10:30:20.827Z"
       },
       "platform": "dramabox",
       "review": "",
@@ -19997,9 +20018,15 @@
         "AX30",
         "Fantasy"
       ],
-      "title": "Kneel! The Donkey Keeper is Your Dragon King"
+      "title": "Kneel! The Donkey Keeper is Your Dragon King",
+      "availability": {
+        "checkedAt": "2026-12-04T10:30:20.827Z",
+        "evidence": "official_playable_episode",
+        "history": [],
+        "state": "available"
+      }
     }
   ],
-  "updatedAt": "2026-12-04T10:19:29.734Z",
+  "updatedAt": "2026-12-04T10:32:42.066Z",
   "version": 1
 }
