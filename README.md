@@ -8,10 +8,10 @@
 
 全平台剧场 · 自动检测连接 · AI 字幕翻译 · 共享弹幕 · 收藏续播
 
-[![Windows 1.1.26](https://img.shields.io/badge/Windows-1.1.26-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.26)
-[![macOS 1.1.26](https://img.shields.io/badge/macOS-1.1.26-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.26)
+[![Windows 1.1.27](https://img.shields.io/badge/Windows-1.1.27-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.27)
+[![macOS 1.1.27](https://img.shields.io/badge/macOS-1.1.27-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.27)
 
-**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.26/DRAVO_1.1.26_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.26](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.26/DRAVO_1.1.26_aarch64.dmg)**
+**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.27/DRAVO_1.1.27_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.27](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.27/DRAVO_1.1.27_aarch64.dmg)**
 
 Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
@@ -21,9 +21,9 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 ---
 
-## 1.1.26 更新
+## 1.1.27 更新
 
-团队工作区支持弹窗登录，可切换账号密码和访问码。作者项目同步改为读取公开清单，项目海报优先加载原尺寸图片。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.26)。
+「我的项目」和「团队作品」采用同样的竖版海报网格，数据复盘页也统一了海报、简介和播放入口。个人项目可从海报右上角编辑。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.27)。
 
 ## 从 DramaBox 开始，找到下一部想看的剧
 
@@ -59,8 +59,8 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 | 系统 | 下载 | 使用要求 |
 | --- | --- | --- |
-| **Windows 1.1.26 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.26/DRAVO_1.1.26_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
-| **Mac 1.1.26 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.26/DRAVO_1.1.26_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
+| **Windows 1.1.27 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.27/DRAVO_1.1.27_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
+| **Mac 1.1.27 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.27/DRAVO_1.1.27_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
 
 **Windows：** 下载并安装后，首次按玻璃向导选择平台并自动检测连接，完成后会记住设置。已开启 VPN 时先检测系统网络；需要时可填写本机 HTTP 代理端口。原安装版可在「设置与快捷键 → 软件更新」检查新版本；下载后会校验更新签名，再由你选择安装。0.8.0 及更早版本需先手动安装新版。
 
@@ -96,15 +96,16 @@ ReelShort、GoodShort、DramaBox、AnyShort、MoboReels、ShortMax、Vigloo 已�
 
 **付费剧集能直接看吗？** 播放始终按平台对当前章节的授权执行。各平台的账号、会员与逐集播放权限相互独立。
 
-**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.26 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
+**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.27 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
 
-**验证到什么程度？** 1.1.26 已通过前端和 Mac 原生回归测试。Windows 安装包、Mac DMG 和两端在线更新包均已校验完整性。在线更新包的签名与版本绑定也已验证。Windows 实机安装仍待验证。
+**验证到什么程度？** 1.1.27 已通过前端和 Mac 原生回归测试。已在 Mac 上检查项目网格、复盘页和返回原卡片。两端更新包均已验证签名与版本绑定。Windows 实机安装仍待验证。
 
 问题反馈请附系统与软件版本、平台、网络方式、剧名 / 集号、操作步骤及提示，并遮住账号和配对码等私人信息：[提交问题](https://github.com/sabermasterlc/dramabox-desktop-releases/issues)。
 
 <details>
 <summary><b>版本记录与开发资料</b></summary>
 
+- [Windows 与 macOS 1.1.27 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.27)
 - [Windows 与 macOS 1.1.26 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.26)
 - [Windows 与 macOS 1.1.25 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.25)
 - [Windows 1.1.16 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.16)
