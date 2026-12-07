@@ -1,6 +1,92 @@
 {
   "projects": [
     {
+      "addedAt": "2026-12-07T02:06:41.782Z",
+      "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036911/42000036911.jpg",
+      "description": "Mia develops a compulsive need for physical intimacy after her boyfriend's emotional abuse. Dressed in a seductive uniform for their promised first night, she is publicly humiliated by Asher and heiress Vanessa and learns their romance was a cruel bet. She impulsively kisses and marries a hotel waiter, unaware he's New York's richest man and a powerful congressman. Cold and seemingly celibate in public, he desires only her in private. Their marriage changes everything.",
+      "dramaUrl": "https://www.dramabox.com/drama/42000036911/Married-the-Waiter-He-s-a-Billionaire",
+      "episodes": 50,
+      "history": [
+        {
+          "heat": null,
+          "plays": 1020723,
+          "favorites": 29823,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-07T01:25:35.575Z",
+          "rating": null,
+          "comments": null,
+          "danmaku": null
+        }
+      ],
+      "id": "dramabox-42000036911-en",
+      "kind": "ai",
+      "metrics": {
+        "heat": null,
+        "plays": 1020723,
+        "favorites": 29823,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-07T01:25:35.575Z",
+        "rating": null,
+        "comments": null,
+        "danmaku": null
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-05",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Sweet Love",
+        "Modern"
+      ],
+      "title": "Married the Waiter, He's a Billionaire"
+    },
+    {
+      "addedAt": "2026-12-07T02:06:41.782Z",
+      "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036903/42000036903.jpg",
+      "description": "On Christmas Eve, quarantine officer Maya caved to pressure and let one flight through. Within hours, a bone-melting virus turned the whole city into hell on earth. Miraculously, she wakes up five hours earlier, just as that same flight lands. This time she slams the lockdown button and seals the airport. An influencer and thirty million livestream viewers call her a lunatic, and every test comes back clean. But when the first bone snaps, who will they beg to save them?",
+      "dramaUrl": "https://www.dramabox.com/drama/42000036903/Doomsday-Flight",
+      "episodes": 50,
+      "history": [
+        {
+          "heat": null,
+          "plays": 192985,
+          "favorites": 7649,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-07T01:25:36.631Z",
+          "rating": null,
+          "comments": null,
+          "danmaku": null
+        }
+      ],
+      "id": "dramabox-42000036903-en",
+      "kind": "ai",
+      "metrics": {
+        "heat": null,
+        "plays": 192985,
+        "favorites": 7649,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-07T01:25:36.631Z",
+        "rating": null,
+        "comments": null,
+        "danmaku": null
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-06",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Comeback Story",
+        "Strong Female Lead"
+      ],
+      "title": "Doomsday Flight"
+    },
+    {
       "addedAt": "2026-10-20T06:28:41.973Z",
       "availability": {
         "checkedAt": "2026-12-04T05:32:46.321Z",
@@ -20027,6 +20113,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-04T10:32:42.066Z",
+  "updatedAt": "2026-12-07T02:06:41.782Z",
   "version": 1
 }
