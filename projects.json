@@ -3,7 +3,7 @@
     {
       "addedAt": "2026-12-07T02:06:41.782Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:49.470Z",
+        "checkedAt": "2026-12-10T01:23:33.499Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -112,6 +112,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:49.470Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 45866,
+          "heat": null,
+          "plays": 1509080,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:33.499Z"
         }
       ],
       "id": "dramabox-42000036911-en",
@@ -119,12 +129,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 42078,
+        "favorites": 45866,
         "heat": null,
-        "plays": 1413130,
+        "plays": 1509080,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:49.470Z"
+        "updatedAt": "2026-12-10T01:23:33.499Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-12-05",
@@ -142,7 +152,7 @@
     {
       "addedAt": "2026-12-07T02:06:41.782Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:49.853Z",
+        "checkedAt": "2026-12-10T01:23:34.039Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -251,6 +261,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:49.853Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 13798,
+          "heat": null,
+          "plays": 382741,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:34.039Z"
         }
       ],
       "id": "dramabox-42000036903-en",
@@ -258,12 +278,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 10277,
+        "favorites": 13798,
         "heat": null,
-        "plays": 308406,
+        "plays": 382741,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:49.853Z"
+        "updatedAt": "2026-12-10T01:23:34.039Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-12-06",
@@ -281,7 +301,7 @@
     {
       "addedAt": "2026-10-20T06:28:41.973Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:50.763Z",
+        "checkedAt": "2026-12-10T01:23:34.581Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -291,16 +311,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000030917/Halloween-Horror-Night-Game-Tempt-the-Vampire-to-Survive",
       "episodes": 51,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 399507,
-          "heat": null,
-          "plays": 14084657,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:53.625Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -1290,6 +1300,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:50.763Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 457216,
+          "heat": null,
+          "plays": 16479268,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:34.581Z"
         }
       ],
       "id": "dramabox-42000030917-en",
@@ -1297,12 +1317,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 455093,
+        "favorites": 457216,
         "heat": null,
-        "plays": 16405345,
+        "plays": 16479268,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:50.763Z"
+        "updatedAt": "2026-12-10T01:23:34.581Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-10-20",
@@ -1320,7 +1340,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:51.144Z",
+        "checkedAt": "2026-12-10T01:23:35.646Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -1330,16 +1350,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000023840/Pregnant-with-the-Dragon-King-s-Triplets",
       "episodes": 44,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 861082,
-          "heat": null,
-          "plays": 33839238,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:54.123Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -2329,6 +2339,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:51.144Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 894773,
+          "heat": null,
+          "plays": 35123408,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:35.646Z"
         }
       ],
       "id": "dramabox-42000023840-en",
@@ -2336,12 +2356,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 893465,
+        "favorites": 894773,
         "heat": null,
-        "plays": 35071545,
+        "plays": 35123408,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:51.144Z"
+        "updatedAt": "2026-12-10T01:23:35.646Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-08-12",
@@ -2359,7 +2379,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:52.053Z",
+        "checkedAt": "2026-12-10T01:23:36.188Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -2369,16 +2389,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000029966/I-Married-the-Beast-and-the-Prince-Regretted-It",
       "episodes": 49,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 110142,
-          "heat": null,
-          "plays": 5133945,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:54.623Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -3368,6 +3378,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:52.053Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 118470,
+          "heat": null,
+          "plays": 5565679,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:36.188Z"
         }
       ],
       "id": "dramabox-42000029966-en",
@@ -3375,12 +3395,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 118211,
+        "favorites": 118470,
         "heat": null,
-        "plays": 5550986,
+        "plays": 5565679,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:52.053Z"
+        "updatedAt": "2026-12-10T01:23:36.188Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-10-13",
@@ -3398,7 +3418,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:52.438Z",
+        "checkedAt": "2026-12-10T01:23:36.921Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -3408,16 +3428,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000023596/The-Dragon-Lord-Returns",
       "episodes": 56,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 757357,
-          "heat": null,
-          "plays": 20386407,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:55.114Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -4407,6 +4417,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:52.438Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 779433,
+          "heat": null,
+          "plays": 20527547,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:36.921Z"
         }
       ],
       "id": "dragon-lord-returns-en",
@@ -4414,12 +4434,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 778742,
+        "favorites": 779433,
         "heat": null,
-        "plays": 20522662,
+        "plays": 20527547,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:52.438Z"
+        "updatedAt": "2026-12-10T01:23:36.921Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-08-10",
@@ -4437,7 +4457,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:52.823Z",
+        "checkedAt": "2026-12-10T01:23:37.664Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -4447,16 +4467,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000025216/Can-t-Take-My-Eyes-Off-You",
       "episodes": 46,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 47457,
-          "heat": null,
-          "plays": 2116068,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:55.565Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -5446,6 +5456,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:52.823Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 47737,
+          "heat": null,
+          "plays": 2137150,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:37.664Z"
         }
       ],
       "id": "dramabox-42000025216-en",
@@ -5453,12 +5473,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 47731,
+        "favorites": 47737,
         "heat": null,
-        "plays": 2136774,
+        "plays": 2137150,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:52.823Z"
+        "updatedAt": "2026-12-10T01:23:37.664Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-08-24",
@@ -5476,7 +5496,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:53.729Z",
+        "checkedAt": "2026-12-10T01:23:38.222Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -5486,16 +5506,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000027409/The-Dragon-King-s-True-Heiress",
       "episodes": 40,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 114896,
-          "heat": null,
-          "plays": 4250120,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:56.028Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -6485,6 +6495,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:53.729Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 122435,
+          "heat": null,
+          "plays": 4544985,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:38.222Z"
         }
       ],
       "id": "dramabox-42000027409-en",
@@ -6492,12 +6512,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 122309,
+        "favorites": 122435,
         "heat": null,
-        "plays": 4539154,
+        "plays": 4544985,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:53.729Z"
+        "updatedAt": "2026-12-10T01:23:38.222Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-09-15",
@@ -6515,7 +6535,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:54.631Z",
+        "checkedAt": "2026-12-10T01:23:38.796Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -6525,16 +6545,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000025718/Beast-Trials-The-Last-True-Tamer",
       "episodes": 48,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 186094,
-          "heat": null,
-          "plays": 7237805,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:56.652Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -7524,6 +7534,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:54.631Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 191596,
+          "heat": null,
+          "plays": 7490948,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:38.796Z"
         }
       ],
       "id": "dramabox-42000025718-en",
@@ -7531,12 +7551,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 191461,
+        "favorites": 191596,
         "heat": null,
-        "plays": 7484176,
+        "plays": 7490948,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:54.631Z"
+        "updatedAt": "2026-12-10T01:23:38.796Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-08-31",
@@ -7551,7 +7571,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:55.016Z",
+        "checkedAt": "2026-12-10T01:23:39.495Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -7561,16 +7581,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000022009/The-Fae-Prince-s-Secret-Heir",
       "episodes": 52,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 441682,
-          "heat": null,
-          "plays": 16577764,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:57.506Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -8560,6 +8570,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:55.016Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 443946,
+          "heat": null,
+          "plays": 16712423,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:39.495Z"
         }
       ],
       "id": "dramabox-42000022009-en",
@@ -8567,12 +8587,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 443928,
+        "favorites": 443946,
         "heat": null,
-        "plays": 16710105,
+        "plays": 16712423,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:55.016Z"
+        "updatedAt": "2026-12-10T01:23:39.495Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-08-03",
@@ -8587,7 +8607,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:55.926Z",
+        "checkedAt": "2026-12-10T01:23:40.037Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -8597,16 +8617,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000026615/The-Professor-s-Forbidden-Protégée",
       "episodes": 43,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 75935,
-          "heat": null,
-          "plays": 2737463,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:58.002Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -9596,6 +9606,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:55.926Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 80365,
+          "heat": null,
+          "plays": 2924714,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:40.037Z"
         }
       ],
       "id": "dramabox-42000026615-en",
@@ -9603,12 +9623,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 80236,
+        "favorites": 80365,
         "heat": null,
-        "plays": 2918969,
+        "plays": 2924714,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:55.926Z"
+        "updatedAt": "2026-12-10T01:23:40.037Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-09-08",
@@ -9626,7 +9646,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:56.316Z",
+        "checkedAt": "2026-12-10T01:23:40.584Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -9636,16 +9656,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000029958/My-Heart-Goes-On-Without-You",
       "episodes": 46,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 14689,
-          "heat": null,
-          "plays": 233403,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:58.502Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -10635,6 +10645,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:56.316Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 14881,
+          "heat": null,
+          "plays": 240948,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:40.584Z"
         }
       ],
       "id": "dramabox-42000029958-en",
@@ -10644,10 +10664,10 @@
         "danmaku": null,
         "favorites": 14881,
         "heat": null,
-        "plays": 240946,
+        "plays": 240948,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:56.316Z"
+        "updatedAt": "2026-12-10T01:23:40.584Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-10-12",
@@ -10665,7 +10685,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:57.221Z",
+        "checkedAt": "2026-12-10T01:23:41.130Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -10675,16 +10695,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000028982/Condemn-Me-My-President",
       "episodes": 43,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 396713,
-          "heat": null,
-          "plays": 13542475,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:58.979Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -11674,6 +11684,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:57.221Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 455045,
+          "heat": null,
+          "plays": 15465929,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:41.130Z"
         }
       ],
       "id": "dramabox-42000028982-en",
@@ -11681,12 +11701,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 452716,
+        "favorites": 455045,
         "heat": null,
-        "plays": 15384968,
+        "plays": 15465929,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:57.221Z"
+        "updatedAt": "2026-12-10T01:23:41.130Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-10-06",
@@ -11701,7 +11721,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:58.126Z",
+        "checkedAt": "2026-12-10T01:23:41.673Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -11711,16 +11731,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000027390/Seven-Seals-Broken-The-Archmage-Returns",
       "episodes": 43,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 19576,
-          "heat": null,
-          "plays": 654621,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:49:59.469Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -12710,6 +12720,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:58.126Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 20318,
+          "heat": null,
+          "plays": 693986,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:41.673Z"
         }
       ],
       "id": "dramabox-42000027390-en",
@@ -12717,12 +12737,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 20299,
+        "favorites": 20318,
         "heat": null,
-        "plays": 692869,
+        "plays": 693986,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:58.126Z"
+        "updatedAt": "2026-12-10T01:23:41.673Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-09-14",
@@ -12740,7 +12760,7 @@
     {
       "addedAt": "2026-10-19T07:19:32.686Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:58.506Z",
+        "checkedAt": "2026-12-10T01:23:42.228Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -12750,16 +12770,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000028927/Don-t-Feed-My-Son-Feed-Me",
       "episodes": 40,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 69701,
-          "heat": null,
-          "plays": 2805215,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:00.136Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -13749,6 +13759,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:58.506Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 73055,
+          "heat": null,
+          "plays": 2973967,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:42.228Z"
         }
       ],
       "id": "dramabox-42000028927-en",
@@ -13756,12 +13776,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 73017,
+        "favorites": 73055,
         "heat": null,
-        "plays": 2971924,
+        "plays": 2973967,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:58.506Z"
+        "updatedAt": "2026-12-10T01:23:42.228Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-10-05",
@@ -13792,16 +13812,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000029963/Too-Wet-For-Yoga",
       "episodes": 37,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 512583,
-          "heat": null,
-          "plays": 13783204,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:00.624Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -14791,6 +14801,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:58.887Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 511172,
+          "heat": null,
+          "plays": 13783204,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:42.760Z"
         }
       ],
       "id": "dramabox-42000029963-en",
@@ -14798,12 +14818,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 511218,
+        "favorites": 511172,
         "heat": null,
         "plays": 13783204,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:58.887Z"
+        "updatedAt": "2026-12-10T01:23:42.760Z"
       },
       "platform": "dramabox",
       "review": "",
@@ -14819,7 +14839,7 @@
     {
       "addedAt": "2026-11-05T09:23:40.521Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:59.267Z",
+        "checkedAt": "2026-12-10T01:23:43.300Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -14829,16 +14849,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000032509/Mafia-Queen-s-Good-Girl",
       "episodes": 50,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 555389,
-          "heat": null,
-          "plays": 17151448,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:01.266Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -15828,6 +15838,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:59.267Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 1018489,
+          "heat": null,
+          "plays": 32378896,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:43.300Z"
         }
       ],
       "id": "3034b6a8-0b15-4136-9935-46c6569a48c4",
@@ -15835,12 +15855,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 1008841,
+        "favorites": 1018489,
         "heat": null,
-        "plays": 32075493,
+        "plays": 32378896,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:59.267Z"
+        "updatedAt": "2026-12-10T01:23:43.300Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-04",
@@ -15858,7 +15878,7 @@
     {
       "addedAt": "2026-11-06T08:15:53.867Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:29:59.649Z",
+        "checkedAt": "2026-12-10T01:23:43.849Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -15868,16 +15888,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000032516/My-Daddy-Is-The-Dragon-God",
       "episodes": 51,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 49479,
-          "heat": null,
-          "plays": 2172995,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:01.755Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -16867,6 +16877,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:29:59.649Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 80162,
+          "heat": null,
+          "plays": 3681992,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:43.849Z"
         }
       ],
       "id": "fd4429d8-eb1b-4e8d-9208-2976f3929369",
@@ -16874,12 +16894,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 79115,
+        "favorites": 80162,
         "heat": null,
-        "plays": 3632353,
+        "plays": 3681992,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:29:59.649Z"
+        "updatedAt": "2026-12-10T01:23:43.849Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-06",
@@ -16897,7 +16917,7 @@
     {
       "addedAt": "2026-11-10T10:11:42.953Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:00.565Z",
+        "checkedAt": "2026-12-10T01:23:44.914Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -16907,16 +16927,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000033055/Get-Me-Out-of-this-Dollhouse-I-Want-My-Daughter-Now",
       "episodes": 57,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 9976,
-          "heat": null,
-          "plays": 285030,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:02.243Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -17906,6 +17916,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:00.565Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 10775,
+          "heat": null,
+          "plays": 331758,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:44.914Z"
         }
       ],
       "id": "1eccd585-effa-4371-b3fb-b216769822c3",
@@ -17915,10 +17935,10 @@
         "danmaku": null,
         "favorites": 10775,
         "heat": null,
-        "plays": 331682,
+        "plays": 331758,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:00.565Z"
+        "updatedAt": "2026-12-10T01:23:44.914Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-10",
@@ -17936,7 +17956,7 @@
     {
       "addedAt": "2026-11-11T02:18:14.216Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:00.944Z",
+        "checkedAt": "2026-12-10T01:23:45.469Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -17946,16 +17966,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000033411/F-Rank-Awakening-Zero-to-Superhero",
       "episodes": 50,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 56019,
-          "heat": null,
-          "plays": 1906150,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:02.726Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -18945,6 +18955,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:00.944Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 110471,
+          "heat": null,
+          "plays": 3549936,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:45.469Z"
         }
       ],
       "id": "de510b38-a6db-4e10-8a44-2d1e3aa55256",
@@ -18952,12 +18972,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 109909,
+        "favorites": 110471,
         "heat": null,
-        "plays": 3523122,
+        "plays": 3549936,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:00.944Z"
+        "updatedAt": "2026-12-10T01:23:45.469Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-11",
@@ -18975,7 +18995,7 @@
     {
       "addedAt": "2026-11-11T02:18:57.825Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:01.328Z",
+        "checkedAt": "2026-12-10T01:23:46.016Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -18985,16 +19005,6 @@
       "dramaUrl": "https://www.dramabox.com/drama/42000033042/After-Giving-Birth-to-Six-Dragonborns-I-Became-the-Dragon-Queen",
       "episodes": 51,
       "history": [
-        {
-          "comments": null,
-          "danmaku": null,
-          "favorites": 360065,
-          "heat": null,
-          "plays": 11771092,
-          "rating": null,
-          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-          "updatedAt": "2026-11-17T20:50:03.205Z"
-        },
         {
           "comments": null,
           "danmaku": null,
@@ -19984,6 +19994,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:01.328Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 1617922,
+          "heat": null,
+          "plays": 52066111,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:46.016Z"
         }
       ],
       "id": "673c30da-01d3-405a-955b-b0c2f234a65e",
@@ -19991,12 +20011,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 1582035,
+        "favorites": 1617922,
         "heat": null,
-        "plays": 50931800,
+        "plays": 52066111,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:01.328Z"
+        "updatedAt": "2026-12-10T01:23:46.016Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-11",
@@ -20014,7 +20034,7 @@
     {
       "addedAt": "2026-12-03T16:47:40.943Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:02.246Z",
+        "checkedAt": "2026-12-10T01:23:46.566Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -20303,6 +20323,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:02.246Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 460117,
+          "heat": null,
+          "plays": 15267031,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:46.566Z"
         }
       ],
       "id": "dramabox-42000035573-en",
@@ -20310,12 +20340,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 438588,
+        "favorites": 460117,
         "heat": null,
-        "plays": 14509691,
+        "plays": 15267031,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:02.246Z"
+        "updatedAt": "2026-12-10T01:23:46.566Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-23",
@@ -20333,7 +20363,7 @@
     {
       "addedAt": "2026-12-03T16:47:40.321Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:02.628Z",
+        "checkedAt": "2026-12-10T01:23:47.102Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -20622,6 +20652,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:02.628Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 38734,
+          "heat": null,
+          "plays": 1493406,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:47.102Z"
         }
       ],
       "id": "dramabox-42000034437-en",
@@ -20629,12 +20669,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 37887,
+        "favorites": 38734,
         "heat": null,
-        "plays": 1452046,
+        "plays": 1493406,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:02.628Z"
+        "updatedAt": "2026-12-10T01:23:47.102Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-21",
@@ -20652,7 +20692,7 @@
     {
       "addedAt": "2026-12-03T16:47:40.993Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:03.019Z",
+        "checkedAt": "2026-12-10T01:23:47.656Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -20941,6 +20981,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:03.019Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 245000,
+          "heat": null,
+          "plays": 8042005,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:47.656Z"
         }
       ],
       "id": "dramabox-42000035582-en",
@@ -20948,12 +20998,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 226099,
+        "favorites": 245000,
         "heat": null,
-        "plays": 7450794,
+        "plays": 8042005,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:03.019Z"
+        "updatedAt": "2026-12-10T01:23:47.656Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-11-27",
@@ -20971,7 +21021,7 @@
     {
       "addedAt": "2026-12-03T16:47:40.707Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:03.402Z",
+        "checkedAt": "2026-12-10T01:23:48.194Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -21260,6 +21310,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:03.402Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 67245,
+          "heat": null,
+          "plays": 2909947,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:48.194Z"
         }
       ],
       "id": "dramabox-42000035584-en",
@@ -21267,12 +21327,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 60780,
+        "favorites": 67245,
         "heat": null,
-        "plays": 2625281,
+        "plays": 2909947,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:03.402Z"
+        "updatedAt": "2026-12-10T01:23:48.194Z"
       },
       "platform": "dramabox",
       "releaseDate": "2026-12-01",
@@ -21290,7 +21350,7 @@
     {
       "addedAt": "2026-12-04T10:19:29.734Z",
       "availability": {
-        "checkedAt": "2026-12-09T01:30:03.785Z",
+        "checkedAt": "2026-12-10T01:23:48.728Z",
         "evidence": "official_playable_episode",
         "history": [],
         "state": "available"
@@ -21529,6 +21589,16 @@
           "rating": null,
           "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
           "updatedAt": "2026-12-09T01:30:03.785Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 621862,
+          "heat": null,
+          "plays": 18504861,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-10T01:23:48.728Z"
         }
       ],
       "id": "dramabox-42000034347-en",
@@ -21536,12 +21606,12 @@
       "metrics": {
         "comments": null,
         "danmaku": null,
-        "favorites": 603859,
+        "favorites": 621862,
         "heat": null,
-        "plays": 17926714,
+        "plays": 18504861,
         "rating": null,
         "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
-        "updatedAt": "2026-12-09T01:30:03.785Z"
+        "updatedAt": "2026-12-10T01:23:48.728Z"
       },
       "platform": "dramabox",
       "review": "",
@@ -21555,6 +21625,6 @@
       "title": "Kneel! The Donkey Keeper is Your Dragon King"
     }
   ],
-  "updatedAt": "2026-12-09T01:30:12.547Z",
+  "updatedAt": "2026-12-10T01:24:21.011Z",
   "version": 1
 }
