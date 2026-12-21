@@ -24053,8 +24053,116 @@
         "Family Intrigue"
       ],
       "title": "Natasha: The Gamble Goddess"
+    },
+    {
+      "addedAt": "2026-12-21T03:59:20.751Z",
+      "availability": {
+        "checkedAt": "2026-12-21T03:58:56.083Z",
+        "evidence": "official_playable_episode",
+        "history": [],
+        "state": "available"
+      },
+      "cover": "https://hwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039026/42000039026.jpg?t=1797240211891",
+      "description": "Orphaned Sarah Miller is shamed for her unusual sweet scent and suffers abuse at home and bullying at school. Her life changes when she meets Adele White, a captivating pastry chef who secretly runs a powerful corporation. As their attraction grows, Sarah is drawn into a web of obsession, betrayal, and corporate secrets. When a ruthless rival seeks to claim her unique gift, Sarah must fight for her freedom and discover whether love can survive shattered trust.",
+      "dramaUrl": "https://www.dramabox.com/drama/42000039026/She-s-My-Only-Unraveling",
+      "episodes": 51,
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 3953,
+          "heat": null,
+          "plays": 7376,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-21T02:57:54.731Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 4083,
+          "heat": null,
+          "plays": 16564,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-21T03:58:56.083Z"
+        }
+      ],
+      "id": "dramabox-42000039026-en",
+      "kind": "ai",
+      "metrics": {
+        "comments": null,
+        "danmaku": null,
+        "favorites": 4083,
+        "heat": null,
+        "plays": 16564,
+        "rating": null,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-21T03:58:56.083Z"
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-21",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "GL",
+        "Billionaire"
+      ],
+      "title": "She's My Only Unraveling"
+    },
+    {
+      "addedAt": "2026-12-21T04:01:10.819Z",
+      "availability": {
+        "checkedAt": "2026-12-21T03:59:49.514Z",
+        "evidence": "official_playable_episode",
+        "history": [],
+        "state": "available"
+      },
+      "cover": "https://hwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039022/42000039022.jpg?t=1797227240748",
+      "description": "For six years, Arthur endured life as a despised coachman, mocked by his wife Alice and her family. No one knew he was the Dragon King, secretly guarding her land, healing her wounds and raising their son Noah alone. When Alice chose her ex-fiancé Roderick and humiliated their son, Arthur shattered their marriage contract and walked away. Now her kingdom is falling, the Elf Queen is by his side, and Alice is begging him to return. Too late. The Dragon King never looks back.",
+      "dramaUrl": "https://www.dramabox.com/drama/42000039022/The-Dragon-King-Bound-by-Love",
+      "episodes": 50,
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 2962,
+          "heat": null,
+          "plays": 12215,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-21T03:59:49.514Z"
+        }
+      ],
+      "id": "dramabox-42000039022-en",
+      "kind": "ai",
+      "metrics": {
+        "comments": null,
+        "danmaku": null,
+        "favorites": 2962,
+        "heat": null,
+        "plays": 12215,
+        "rating": null,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-21T03:59:49.514Z"
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-21",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Dragon",
+        "Son-in-Law"
+      ],
+      "title": "The Dragon King Bound by Love"
     }
   ],
-  "updatedAt": "2026-12-21T02:44:37.636Z",
+  "updatedAt": "2026-12-21T04:01:10.819Z",
   "version": 1
 }
