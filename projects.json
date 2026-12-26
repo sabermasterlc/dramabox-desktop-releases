@@ -29748,8 +29748,126 @@
         "Justice Served"
       ],
       "title": "Big Mistake: Kicking Out the Billionaire on Christmas Eve"
+    },
+    {
+      "addedAt": "2026-12-26T10:06:23.255Z",
+      "cover": "https://hwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039682/42000039682.jpg?t=1797844599551",
+      "description": "After a Christmas Eve accident steals her memory, a missing CEO's wife spends sixteen years raising an orphan boy as her own. When he marries into wealth, he cruelly casts her aside. Seeking work as a cleaner, she crosses paths with the powerful husband who never stopped searching for her—and the family she forgot.",
+      "dramaUrl": "https://www.dramabox.com/drama/42000039682/Dumped-by-My-Son-Turns-Out-I-m-the-CEO-s-Wife",
+      "episodes": 56,
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 3790,
+          "heat": null,
+          "plays": 13933,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-23T03:39:07.676Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 72135,
+          "heat": null,
+          "plays": 1917280,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-26T10:05:50.420Z"
+        }
+      ],
+      "availability": {
+        "checkedAt": "2026-12-26T10:05:50.420Z",
+        "evidence": "official_playable_episode",
+        "history": [],
+        "state": "available"
+      },
+      "id": "dramabox-42000039682-en",
+      "kind": "ai",
+      "metrics": {
+        "comments": null,
+        "danmaku": null,
+        "favorites": 72135,
+        "heat": null,
+        "plays": 1917280,
+        "rating": null,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-26T10:05:50.420Z"
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-23",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Second Chance",
+        "Family Bonds"
+      ],
+      "title": "Dumped by My Son, Turns Out I'm the CEO's Wife"
+    },
+    {
+      "addedAt": "2026-12-26T10:06:23.255Z",
+      "cover": "https://hwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039674/42000039674.jpg?t=1797905788777",
+      "description": "Burdened by her adoptive mother's debts, culinary prodigy Hailey runs a food truck and feeds young Mia in exchange for hand-drawn money. Mia's brother, powerful Kane Moretti, brings Hailey into his world. After betrayal drives her away, she opens a restaurant and wins a cooking championship. Kane learns to support her dreams and proposes with a homemade cheeseburger. Together, they begin a new life in Paris.",
+      "dramaUrl": "https://www.dramabox.com/drama/42000039674/The-Mafia-Boss-s-Master-Chef-Wife",
+      "episodes": 50,
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 4717,
+          "heat": null,
+          "plays": 13663,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-23T03:49:15.329Z"
+        },
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 58552,
+          "heat": null,
+          "plays": 2477403,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-26T10:05:50.237Z"
+        }
+      ],
+      "availability": {
+        "checkedAt": "2026-12-26T10:05:50.237Z",
+        "evidence": "official_playable_episode",
+        "history": [],
+        "state": "available"
+      },
+      "id": "dramabox-42000039674-en",
+      "kind": "ai",
+      "metrics": {
+        "comments": null,
+        "danmaku": null,
+        "favorites": 58552,
+        "heat": null,
+        "plays": 2477403,
+        "rating": null,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-26T10:05:50.237Z"
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-23",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Destined Love",
+        "Modern"
+      ],
+      "title": "The Mafia Boss's Master Chef Wife"
     }
   ],
-  "updatedAt": "2026-12-23T03:39:08.600Z",
+  "updatedAt": "2026-12-26T10:06:23.255Z",
   "version": 1
 }
