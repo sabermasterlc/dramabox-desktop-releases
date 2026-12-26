@@ -8,10 +8,10 @@
 
 全平台剧场 · 自动检测连接 · AI 字幕翻译 · 共享弹幕 · 收藏续播
 
-[![Windows 1.1.33](https://img.shields.io/badge/Windows-1.1.33-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.33)
-[![macOS 1.1.33](https://img.shields.io/badge/macOS-1.1.33-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.33)
+[![Windows 1.1.34](https://img.shields.io/badge/Windows-1.1.34-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.34)
+[![macOS 1.1.34](https://img.shields.io/badge/macOS-1.1.34-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.34)
 
-**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.33/DRAVO_1.1.33_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.33](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.33/DRAVO_1.1.33_aarch64.dmg)**
+**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.34/DRAVO_1.1.34_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.34](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.34/DRAVO_1.1.34_aarch64.dmg)**
 
 Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
@@ -21,9 +21,9 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 ---
 
-## 1.1.33 更新
+## 1.1.34 更新
 
-修复 Windows 系统代理例外导致订阅无法导入的问题。Windows 和 Mac 都会显示订阅下载线路，有可切换的代理时，连接失败后可直接换线重试。订阅被拒、证书错误和节点测试失败各有对应提示。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.33)。
+Windows 首次导入订阅时，默认沿用 DRAVO 已识别的本机代理。导入后可以单独保存，即使订阅服务器暂时离线，重启也能恢复上次保存的节点。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.34)。
 
 ## 从 DramaBox 开始，找到下一部想看的剧
 
@@ -59,10 +59,10 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 | 系统 | 下载 | 使用要求 |
 | --- | --- | --- |
-| **Windows 1.1.33 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.33/DRAVO_1.1.33_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
-| **Mac 1.1.33 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.33/DRAVO_1.1.33_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
+| **Windows 1.1.34 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.34/DRAVO_1.1.34_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
+| **Mac 1.1.34 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.34/DRAVO_1.1.34_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
 
-**Windows：** 下载并安装后，首次按玻璃向导选择平台并自动检测连接，完成后会记住设置。已开启 VPN 时先检测系统网络；需要时可填写本机 HTTP 代理端口。也可以在「设置 → 网络连接 → DramaBox 专用线路」导入 Clash／Mihomo 的 HTTPS 订阅，通过测试后重启软件生效。原安装版可在「设置与快捷键 → 软件更新」检查新版本；下载后会校验更新签名，再由你选择安装。0.8.0 及更早版本需先手动安装新版。
+**Windows：** 下载并安装后，首次按玻璃向导选择平台并自动检测连接，完成后会记住设置。已开启 VPN 时先检测系统网络；需要时可填写本机 HTTP 代理端口。也可以在「设置 → 网络连接 → DramaBox 专用线路」导入 Clash／Mihomo 的 HTTPS 订阅，选好节点后点击「测试并应用」或「仅保存，重启生效」。从旧版升级后需保存一次才能建立加密缓存。原安装版可在「设置与快捷键 → 软件更新」检查新版本；下载后会校验更新签名，再由你选择安装。0.8.0 及更早版本需先手动安装新版。
 
 **Mac：** 退出旧应用，将 DMG 内的 `DRAVO.app` 拖到“应用程序”；更新时替换原应用即可，保留原有本机数据目录。1.1.10 及更早版本需先手动安装新版；从 1.1.11 起可在软件中检查、下载并安装后续更新。应用使用 ad-hoc 签名，尚未完成 Apple 公证。
 
@@ -96,16 +96,16 @@ ReelShort、GoodShort、DramaBox、AnyShort、MoboReels、ShortMax、Vigloo 已�
 
 **付费剧集能直接看吗？** 播放始终按平台对当前章节的授权执行。各平台的账号、会员与逐集播放权限相互独立。
 
-**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.33 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
+**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.34 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
 
-**验证到什么程度？** 1.1.33 已通过前端和 Mac 原生回归测试，Windows 订阅和下架判定通过原生专项测试。Windows 与 Mac 更新包均已验证签名及版本绑定，Windows 安装包已解包核对，尚未在 Windows 真机上安装。
+**验证到什么程度？** 1.1.34 已在 Windows 测试环境验证订阅导入、加密保存和离线恢复。双端更新包的签名及版本绑定已验证。尚未在团队 Windows 电脑上使用实际订阅验证播放。
 
 问题反馈请附系统与软件版本、平台、网络方式、剧名 / 集号、操作步骤及提示，并遮住订阅地址、账号和配对码等私人信息：[提交问题](https://github.com/sabermasterlc/dramabox-desktop-releases/issues)。
 
 <details>
 <summary><b>版本记录与开发资料</b></summary>
 
-- [Windows 与 macOS 1.1.33 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.33)
+- [Windows 与 macOS 1.1.34 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.34)
 - [Windows 与 macOS 1.1.31 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.31)
 - [Windows 与 macOS 1.1.30 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.30)
 - [Windows 与 macOS 1.1.29 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.29)
