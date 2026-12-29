@@ -1,6 +1,49 @@
 {
   "projects": [
     {
+      "addedAt": "2026-12-29T08:26:31.173Z",
+      "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039678/42000039678.jpg@w=360&h=640",
+      "description": "Ashley Jones wants a fresh start at college. Instead, she's sharing a bathroom with Nolan Hart: campus football king, her brother's best friend, and the one guy who is completely off-limits. Nolan swore to keep every boy away from his best friend's little sister. But one embarrassing accident after another keeps pulling them closer, and soon the guy guarding her heart is the one she wants most. Bro code or first love: which one breaks first?",
+      "dramaUrl": "https://www.dramabox.com/drama/42000039678/Thirsting-over-My-Brother-s-Best-Friend",
+      "episodes": 54,
+      "history": [
+        {
+          "comments": null,
+          "danmaku": null,
+          "favorites": 6298,
+          "heat": null,
+          "plays": 9561,
+          "rating": null,
+          "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+          "updatedAt": "2026-12-29T03:24:30.159Z"
+        }
+      ],
+      "id": "dramabox-42000039678-en",
+      "kind": "ai",
+      "metrics": {
+        "comments": null,
+        "danmaku": null,
+        "favorites": 6298,
+        "heat": null,
+        "plays": 9561,
+        "rating": null,
+        "source": "DramaBox 官网详情：观看 / 追剧指标，统计周期未公开",
+        "updatedAt": "2026-12-29T03:24:30.159Z"
+      },
+      "platform": "dramabox",
+      "releaseDate": "2026-12-29",
+      "releaseDateField": "firstShelfTime",
+      "review": "",
+      "role": "",
+      "scope": "creator",
+      "status": "已上线",
+      "tags": [
+        "Family Bonds",
+        "Sweet Love"
+      ],
+      "title": "Thirsting over My Brother's Best Friend"
+    },
+    {
       "addedAt": "2026-12-07T02:06:41.782Z",
       "availability": {
         "checkedAt": "2026-12-27T09:59:45.898Z",
@@ -34188,6 +34231,6 @@
       "title": "The Mafia Boss's Master Chef Wife"
     }
   ],
-  "updatedAt": "2026-12-27T10:04:02.018Z",
+  "updatedAt": "2026-12-29T08:26:31.173Z",
   "version": 1
 }
