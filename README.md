@@ -8,10 +8,10 @@
 
 全平台剧场 · 自动检测连接 · AI 字幕翻译 · 共享弹幕 · 收藏续播
 
-[![Windows 1.1.38](https://img.shields.io/badge/Windows-1.1.38-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.38)
-[![macOS 1.1.38](https://img.shields.io/badge/macOS-1.1.38-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.38)
+[![Windows 1.1.39](https://img.shields.io/badge/Windows-1.1.39-27DCCB?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.39)
+[![macOS 1.1.39](https://img.shields.io/badge/macOS-1.1.39-AF8CFF?style=flat-square&labelColor=171B29)](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.39)
 
-**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.38/DRAVO_1.1.38_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.38](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.38/DRAVO_1.1.38_aarch64.dmg)**
+**[⬇ 下载 Windows 安装版](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.39/DRAVO_1.1.39_x64-setup.exe)**　｜　**[🍎 下载 Mac 1.1.39](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.39/DRAVO_1.1.39_aarch64.dmg)**
 
 Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
@@ -21,9 +21,9 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 ---
 
-## 1.1.38 更新
+## 1.1.39 更新
 
-「团队作品」新增云端数据看板。登录团队工作区后，可查看播放趋势、采集状态和回退记录，并导出首月实测节点。数据充足时提供未来 6 小时和 24 小时的播放预测。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.38)。
+在「团队作品 → 云端数据看板」按封面浏览作品，对照最近 24 小时、7 天或 14 天的播放走势。点击作品可逐笔查看实测与预测，在详情里直接切换其他作品。[查看完整发行说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.39)。
 
 ## 从 DramaBox 开始，找到下一部想看的剧
 
@@ -59,12 +59,12 @@ Windows 10 / 11 · macOS 14+，Apple M 系列芯片
 
 | 系统 | 下载 | 使用要求 |
 | --- | --- | --- |
-| **Windows 1.1.38 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.38/DRAVO_1.1.38_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
-| **Mac 1.1.38 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.38/DRAVO_1.1.38_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
+| **Windows 1.1.39 · x64** | **[下载安装包](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.39/DRAVO_1.1.39_x64-setup.exe)** | Windows 10 / 11，使用系统 WebView2；AI 组件按需准备 |
+| **Mac 1.1.39 · Apple Silicon** | **[下载 DMG](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/download/v1.1.39/DRAVO_1.1.39_aarch64.dmg)** | macOS 14+、Apple M 系列芯片；软件内检查、下载及签名校验更新 |
 
 **Windows：** 下载并安装后，首次按玻璃向导选择平台并自动检测连接，完成后会记住设置。已开启 VPN 时先检测系统网络；需要时可填写本机 HTTP 代理端口。原安装版可在「设置与快捷键 → 软件更新」检查新版本；下载后会校验更新签名，再由你选择安装。0.8.0 及更早版本需先手动安装新版。
 
-**Mac：** 退出旧应用，将 DMG 内的 `DRAVO.app` 拖到“应用程序”；更新时替换原应用即可，保留原有本机数据目录。1.1.10 及更早版本需先手动安装一次 1.1.38；从 1.1.11 起可在软件中检查、下载并安装后续更新。应用使用 ad-hoc 签名，尚未完成 Apple 公证。
+**Mac：** 退出旧应用，将 DMG 内的 `DRAVO.app` 拖到“应用程序”；更新时替换原应用即可，保留原有本机数据目录。1.1.10 及更早版本需先手动安装一次 1.1.39；从 1.1.11 起可在软件中检查、下载并安装后续更新。应用使用 ad-hoc 签名，尚未完成 Apple 公证。
 
 本地 AI 首次需下载约 3.1 GB 组件，并至少预留 12 GB 空间。模型启用前请阅读并接受其使用条款。Windows 系统字幕与 Windows 画面 OCR 不适用于 Mac。
 
@@ -96,15 +96,17 @@ Windows 关闭窗口时可选择收起到托盘或退出，支持记住选择；
 
 **付费剧集能直接看吗？** 播放始终按平台对当前章节的授权执行。各平台的账号、会员与逐集播放权限相互独立。
 
-**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.38 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
+**Mac 应该下哪一份？** 上方的 **DRAVO 1.1.39 DMG**。它延续原 Tauri Mac 客户端，支持 macOS 14+ 与 Apple M 芯片；旧 SwiftUI 0.1.0 属于另一条开发预览，不能代替此安装包。
 
-**验证到什么程度？** 1.1.38 已通过自动化测试、正式接口核对和 Mac 安装包检查。Windows 实机安装和各平台完整在线播放仍需另行验证。
+**验证到什么程度？** 1.1.39 已通过自动化测试、正式接口核对和 Mac 安装包检查。Windows 实机安装和各平台完整在线播放仍需另行验证。
 
 问题反馈请附系统与软件版本、平台、网络方式、剧名 / 集号、操作步骤及提示，并遮住账号和配对码等私人信息：[提交问题](https://github.com/sabermasterlc/dramabox-desktop-releases/issues)。
 
 <details>
 <summary><b>版本记录与开发资料</b></summary>
 
+- [Windows 1.1.39 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.39)
+- [Mac 1.1.39 软件内更新](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.39)
 - [Windows 1.1.38 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.38)
 - [Mac 1.1.38 软件内更新](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.38)
 - [Windows 与 macOS 1.1.37 更新说明](https://github.com/sabermasterlc/dramabox-desktop-releases/releases/tag/v1.1.37)
